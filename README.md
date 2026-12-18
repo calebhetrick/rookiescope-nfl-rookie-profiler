@@ -2,7 +2,7 @@
 
 A context-aware machine learning profiler that predicts how many PPR fantasy points per game an NFL quarterback, running back, wide receiver or tight end will score in his first two seasons, using his draft position, NFL Combine testing and college production.
 
-Built for DATA 675 (Data Analytics capstone sequence) at the University of Maryland Global Campus.
+Built for DATA 675 at the University of Maryland Global Campus, then extended with a tested pipeline and a model-vs-market backtest.
 
 ![SHAP summary for the champion XGBoost model](results/fig_shap_pooled_xgb.png)
 
@@ -34,9 +34,9 @@ The final models were chosen by a rule fixed before seeing results (lowest poole
 ```
 rookiescope.ipynb        Full analysis, written for technical and non-technical readers
 pipeline/
-  cohort.py              Builds the draft cohort and joins player IDs
+  cohort.py              Builds the study cohort from draft picks (so players who skipped the combine aren't dropped)
   market.py              Pulls dated dynasty market values from GitHub history
-  backtest.py            Backtests model rankings against market prices
+  backtest.py            Walk-forward backtest: what the model would have said each August vs. the market's price that week
 tests/                   pytest checks for each pipeline module
 results/                 Report figures and holdout predictions
 data/manual/             Hand-collected fixes for players with missing college data
