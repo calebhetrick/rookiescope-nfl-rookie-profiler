@@ -1,0 +1,39 @@
+gsis_id,player_name,pos,school,draft_year_x,pick,fantasy_ppg_y1_2,fbs_school
+00-0027939,Cam Newton,QB,Auburn,2011.0,1.0,21.6625,True
+00-0032241,Todd Gurley,RB,Georgia,2015.0,10.0,14.020689655172415,True
+00-0033127,Will Fuller,WR,Notre Dame,2016.0,21.0,10.058333333333334,True
+00-0029293,Marvin Jones,WR,California,2012.0,166.0,9.895833333333334,True
+00-0032257,Duke Johnson,RB,Miami (FL),2015.0,77.0,9.640625,True
+00-0027795,David Gettis,WR,Baylor,2010.0,198.0,7.571428571428571,True
+00-0029731,Fozzy Whittaker,RB,Texas,2012.0,,6.2666666666666675,True
+00-0027450,Preston Parker,WR,Florida State,2010.0,,6.1,True
+00-0029660,T.J. Graham,WR,North Carolina State,2012.0,69.0,4.52258064516129,True
+00-0032170,Rashad Greene,WR,Florida State,2015.0,139.0,4.1923076923076925,True
+00-0027772,Anthony Dixon,RB,Mississippi State,2010.0,173.0,3.2049999999999996,True
+00-0030670,Bennie Fowler,WR,Michigan State,2014.0,,2.7923076923076926,True
+00-0029260,LaMichael James,RB,Oregon,2012.0,61.0,2.5363636363636366,True
+00-0028509,Zack Pianalto,TE,North Carolina,2011.0,,2.0,True
+00-0027780,Nate Byham,TE,Pittsburgh,2010.0,182.0,1.2833333333333334,True
+00-0038124,Christian Watson,WR,North Dakota St.,2022.0,34.0,11.53913043478261,False
+00-0031051,John Brown,WR,Pittsburg State,2014.0,91.0,11.435483870967742,False
+00-0027754,John Skelton,QB,Fordham,2010.0,155.0,10.823076923076924,False
+00-0037012,Trey Lance,QB,North Dakota St.,2021.0,3.0,9.672500000000001,False
+00-0028052,Cecil Shorts,WR,Mount Union,2011.0,114.0,9.25,False
+00-0028442,Ricardo Lockette,WR,Fort Valley State,2011.0,,9.25,False
+00-0027691,Andre Roberts,WR,Citadel,2010.0,88.0,7.346153846153846,False
+00-0027518,Donald Jones,WR,Youngstown State,2010.0,,6.10625,False
+00-0033896,Adam Shaheen,TE,Ashland,2017.0,45.0,6.05,False
+00-0036422,Adam Trautman,TE,Dayton,2020.0,105.0,4.828571428571429,False
+00-0032123,Tre McBride,WR,William & Mary,2015.0,245.0,4.800000000000001,False
+00-0029640,Brian Quick,WR,Appalachian State,2012.0,33.0,3.5285714285714285,False
+00-0032661,Ben Braunecker,TE,Harvard,2016.0,,2.7000000000000006,False
+00-0028174,Stephen Burton,WR,West Texas A&M,2011.0,236.0,2.5375,False
+00-0031001,Jeff Janis,WR,Saginaw Valley State,2014.0,236.0,2.25,False
+00-0033576,Eric Saubert,TE,Drake,2017.0,174.0,1.9600000000000002,False
+00-0028063,Taiwan Jones,RB,East. Washington,2011.0,125.0,1.8888888888888888,False
+00-0030806,Nic Jacobs,TE,McNeese State,2014.0,,1.866666666666667,False
+00-0028263,Andre Holmes,WR,Hillsdale,2011.0,,1.55,False
+00-0035021,Ashton Dulin,WR,Malone University (Ohio),2019.0,,1.4555555555555555,False
+00-0027692,Armanti Edwards,WR,Appalachian State,2010.0,89.0,0.41000000000000003,False
+00-0028067,Julius Thomas,TE,Portland State,2011.0,129.0,0.375,False
+00-0030175,Ryan Spadola,WR,Lehigh,2013.0,,0.0,False
